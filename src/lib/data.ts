@@ -4,10 +4,12 @@ export interface Project {
   techStack: string[];
   image: string;
   liveUrl?: string;
+  liveLabel?: string;
   githubUrl?: string;
   trailerUrl?: string;
   company: string;
-  comingSoon?: boolean;
+  iosComingSoon?: boolean;
+  pixelArt?: boolean;
 }
 
 export interface Experience {
@@ -104,7 +106,10 @@ export const projects: Project[] = [
     techStack: [],
     image: "/rootpace.png",
     company: "Personal Project",
-    comingSoon: true,
+    liveUrl: "https://play.google.com/store/apps/details?id=com.TorogozGames.Rootpace&pcampaignid=web_share",
+    liveLabel: "Google Play",
+    iosComingSoon: true,
+    pixelArt: true,
   },
   {
     title: "Mayan Stacker",

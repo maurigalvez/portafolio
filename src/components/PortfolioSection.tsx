@@ -20,23 +20,18 @@ export default function PortfolioSection() {
             <AnimatedSection key={project.title}>
               <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 h-full flex flex-col">
                 <div
-                  className={`relative w-full h-48 ${project.comingSoon ? "bg-[#8ccbeb]" : ""}`}
+                  className={`relative w-full h-48 ${project.pixelArt ? "bg-[#8ccbeb]" : ""}`}
                 >
                   <Image
                     src={project.image}
                     alt={project.title}
                     fill
                     className={
-                      project.comingSoon
+                      project.pixelArt
                         ? "object-contain [image-rendering:pixelated]"
                         : "object-cover"
                     }
                   />
-                  {project.comingSoon && (
-                    <span className="absolute top-3 right-3 text-xs font-semibold text-white bg-gray-900/70 px-3 py-1 rounded-full">
-                      Coming Soon
-                    </span>
-                  )}
                 </div>
 
                 <div className="p-6 flex flex-col flex-grow">
@@ -73,8 +68,13 @@ export default function PortfolioSection() {
                         className="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-sm font-medium transition-colors"
                       >
                         <ExternalLink size={16} />
-                        Live Site
+                        {project.liveLabel ?? "Live Site"}
                       </a>
+                    )}
+                    {project.iosComingSoon && (
+                      <span className="flex items-center px-4 py-2 border border-dashed border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 rounded-lg text-sm font-medium">
+                        iOS Coming Soon
+                      </span>
                     )}
                     {project.trailerUrl && (
                       <a
