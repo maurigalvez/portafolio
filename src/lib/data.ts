@@ -45,6 +45,8 @@ export const techStack = [
   "Firebase",
   "Multiplayer",
   "VR",
+  "Android",
+  "iOS",
 ];
 
 export const socialLinks: SocialLink[] = [
@@ -108,6 +110,7 @@ export const projects: Project[] = [
     company: "Personal Project",
     liveUrl: "https://play.google.com/store/apps/details?id=com.TorogozGames.Rootpace&pcampaignid=web_share",
     liveLabel: "Google Play",
+    trailerUrl: "https://www.youtube.com/watch?v=D9RugdekIX8",
     iosComingSoon: true,
     pixelArt: true,
   },
